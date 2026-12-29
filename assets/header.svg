@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Abhishek Kumar Yadav: Cloud, DevOps and AI/ML">
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;font-size:16px}
+  .name{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:50px;font-weight:800;fill:url(#g)}
+  .w{fill:#e6edf3}.ok{fill:#3fb950}
+  .l{animation:in .5s ease both}.b{animation-delay:.5s}.c{animation-delay:1s}.d{animation-delay:1.5s}
+  .cur{animation:blink 1s step-end infinite}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.l,.cur{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="278" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<circle cx="26" cy="24" r="6" fill="#ff5f56"/><circle cx="46" cy="24" r="6" fill="#ffbd2e"/><circle cx="66" cy="24" r="6" fill="#27c93f"/>
+<text x="450" y="29" text-anchor="middle">abhishek@cloud: ~</text>
+<path d="M2 46H898" stroke="#30363d"/>
+<g class="l"><text x="36" y="82"><tspan class="ok">$</tspan> <tspan class="w">whoami</tspan></text></g>
+<g class="l b"><text class="name" x="34" y="140">Abhishek Kumar Yadav</text></g>
+<g class="l c"><text x="36" y="182"><tspan class="ok">$</tspan> <tspan class="w">cat stack.txt</tspan></text>
+<text x="36" y="210">Cloud  ·  DevOps  ·  AI/ML  ·  Full Stack</text></g>
+<g class="l d"><text x="36" y="248"><tspan class="ok">$</tspan> <tspan class="w">./build --ship</tspan></text><rect class="cur" x="200" y="234" width="9" height="18" fill="#22d3ee"/></g>
+<rect x="14" y="274" width="872" height="3" fill="url(#g)"/>
+</svg>
