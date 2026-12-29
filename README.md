@@ -66,29 +66,25 @@ flowchart LR
 
 ## 🌍 Open source
 
-| Project | Contribution | Status |
+| Project | Contribution |
 |---|---|---|
-| **Karmada** (CNCF) | [WSL2 setup guide and local setup script](https://github.com/karmada-io/karmada/pull/7575) | 🟡 In review |
-| **Pathfinder AI** | [Features and docs, 8 pull requests](https://github.com/harshdwivediiiii/pathfinder-ai/pulls?q=is%3Apr+author%3Aabhishekk-y16) | 🟣 Merged |
-| **Driver Drowsiness Detection** | [README and contributors](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/1) | 🟣 Merged |
+| **Karmada** (CNCF) | [WSL2 setup guide and local setup script](https://github.com/karmada-io/karmada/pull/7575) |
+| **Pathfinder AI** | [Features and docs, 8 pull requests](https://github.com/harshdwivediiiii/pathfinder-ai/pulls?q=is%3Apr+author%3Aabhishekk-y16) |
+| **Driver Drowsiness Detection** | [README and contributors](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/1) |
 
 **Latest pull requests** (updates itself daily)
 
 <!--PRS:START-->
 - 🟡 [Clarify Andaaz-Se’s purpose in the README](https://github.com/abhishekk-y16/Andaaz-Se/pull/1) · `abhishekk-y16/Andaaz-Se`
 - 🟡 [docs: add lightweight WSL2 setup guide and fast local setup script](https://github.com/karmada-io/karmada/pull/7575) · `karmada-io/karmada`
-- 🟡 [Update FPS description in README](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/2) · `harshdwivediiiii/Driver-Drowsiness-Detection`
-- 🟣 [Improve README and add contributors](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/1) · `harshdwivediiiii/Driver-Drowsiness-Detection`
-- 🟣 [ADDED NEW FEATURE](https://github.com/harshdwivediiiii/pathfinder-ai/pull/8) · `harshdwivediiiii/pathfinder-ai`
-<!--PRS:END-->
 
 ## 🎤 Community
 
-**AWS Student Builder Group Leader at RCET** (Nov 2025 to Nov 2026)
+**AWS SBGL** (Nov 2025 to Nov 2026)
 
-- Built a community of **100+ members**, with **50+ AWS-certified** students
-- Took the group through **Bronze → Silver → Gold**
-- Hosted **AWS Student Community Day Bhilai 2026**, the first at RCET
+- Built a community of **500+ members**
+- Took through **Bronze → Silver → Gold**
+- Hosted **AWS Student Community Day Bhilai 2026**, the first at on Campus
 - Ran sessions on SageMaker, Cloud & DevOps and Kiro
 
 ## 🛠️ Toolbox
