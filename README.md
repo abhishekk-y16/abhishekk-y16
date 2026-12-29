@@ -1,59 +1,117 @@
-<div align="center">  
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&text=Welcome%20to%20Abhishek's%20Code%20Space&fontSize=42&color=gradient&customColorList=6,11,20&fontAlignY=35&desc=&descSize=18&descAlignY=55" />
-  
-</div> 
-
----
----
-
-## 👨‍💻 About Me  
-
-```javascript
-const abhishek = {
-  name: "Abhishek Kumar Yadav",
-  role: "CSE Student | Cloud Native Developer | AI/ML Enthusiast | Devops Engineer",
-  college: "Rungta College of Engineering and Technology",
-  batch: "2024-2028",
-  location: "Bhilai, Chhattisgarh, India",
-
-  leadership: {
-    aws_student_builder_group_leader: true,
-    team_lead_oncampus: true,
-    impact: "Mentored 100+ students in cloud & development"
-  },
-
-  currently_learning: ["DSA", "MERN Stack", "NLP", "AWS Cloud"],
-  goal: "Building innovative projects + Securing excellent placement",
-  inspiration: ["Ratan Tata", "Sundar Pichai", "Satya Nadella"] 
-};
-```
-
-🔭 Currently Building: AI/ML & Full Stack projects.
-
-🌱 Learning: DSA, MERN Stack, Natural Language Processing
-
-👨‍✈️ Leading: AWS Student Builder Group workshops, hackathons & tech events
-
-🎯 Focus: Placement-oriented learning with hands-on project experience
-
-💬 Ask me about: Python, JavaScript, React, Node.js, AI/ML, Cloud. 
-
-## 🛠️ What I Use for Building
-
 <div align="center">
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css&perline=5&theme=dark" />
+<img src="./assets/header.svg" alt="Abhishek Kumar Yadav: Cloud, DevOps and AI/ML" width="100%"/>
 
-### 🚀 Full Stack Development
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,flask&perline=5&theme=dark" />
-
-### 🤖 AI/ML Technologies
-<img src="https://img.shields.io/badge/Natural_Language_Processing-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /> <img src="https://img.shields.io/badge/BERT-4285F4?style=for-the-badge&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Transformers-FFD43B?style=for-the-badge&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-
-### ☁️ Tools & Cloud
-<img src="https://skillicons.dev/icons?i=aws,git,github,vscode&perline=4&theme=dark" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-akydev.vercel.app-0d1117?style=for-the-badge&logo=vercel)](https://akydev.vercel.app)
 
 </div>
 
+**Third-year CSE (AI/ML) student at RCET Bhilai.** I like taking an idea from a model or an API all the way to something deployed. Coming from a tier-3 college taught me to build the room I wanted to be in.
+
+## 🚀 Featured builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🕵️ [VeriGraph AI](https://github.com/abhishekk-y16/VeriGraph-AI)
+Propaganda detection and claim verification with DistilBERT.
+
+🥈 **Runner-up, Hack-Sprint (March 2026), team lead**
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 [KisanBuddy](https://github.com/abhishekk-y16/KisanBuddy)
+Crop disease diagnosis, market prices and weather alerts for farmers, in Indian languages.
+
+[Live demo →](https://kisan-buddy.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🍲 [Andaaz Se](https://github.com/abhishekk-y16/Andaaz-Se)
+Turns spoken family recipes in Indian languages into structured steps, using Amazon Transcribe and Claude on Bedrock.
+
+</td>
+<td valign="top">
+
+### 📈 [EleUse](https://github.com/abhishekk-y16/EleUse)
+Demand forecasting with Random Forest.
+
+[Live demo →](https://eleuse.vercel.app)
+
+</td>
+</tr>
+</table>
+
+**How Andaaz Se works**
+
+```mermaid
+flowchart LR
+  A[🎙️ Voice recipe] --> B[Amazon Transcribe] --> C[✍️ You review] --> D[Claude on Bedrock] --> E[📋 Recipe]
+```
+
+<details>
+<summary><b>📦 More from the workshop</b></summary>
+
+| Project | What it is |
+|---|---|
+| [DriveOps](https://github.com/abhishekk-y16/DriveOps) | Car rental app with an AWS deployment pipeline (EC2, S3, IAM, SNS) |
+| [KubeServe](https://github.com/abhishekk-y16/KubeServe) | FastAPI on Kubernetes with Docker and GitHub Actions |
+| [RAG AI Agent](https://github.com/abhishekk-y16/RAG-AI-Agent) | Document search and Q&A with FastAPI, Groq and React |
+| [SageMaker Student Model](https://github.com/abhishekk-y16/ML-SageMaker-Student-Performance-Model) | Regression model deployed on AWS SageMaker |
+| [Dev Utils](https://github.com/abhishekk-y16/dev-utils) | Everyday developer tools in the browser · [live](https://dev-utils-chi.vercel.app) |
+| [AWS Beginner's Guide](https://github.com/abhishekk-y16/AWS_Complete_Beginners_Guide) | ⭐ A starting point for people new to AWS |
+
+</details>
+
+## 🌍 Open source
+
+| Project | Contribution | Status |
+|---|---|---|
+| **Karmada** (CNCF) | [WSL2 setup guide and local setup script](https://github.com/karmada-io/karmada/pull/7575) | 🟡 In review |
+| **Pathfinder AI** | [Features and docs, 8 pull requests](https://github.com/harshdwivediiiii/pathfinder-ai/pulls?q=is%3Apr+author%3Aabhishekk-y16) | 🟣 Merged |
+| **Driver Drowsiness Detection** | [README and contributors](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/1) | 🟣 Merged |
+
+**Latest pull requests** (updates itself daily)
+
+<!--PRS:START-->
+- 🟡 [Clarify Andaaz-Se’s purpose in the README](https://github.com/abhishekk-y16/Andaaz-Se/pull/1) · `abhishekk-y16/Andaaz-Se`
+- 🟡 [docs: add lightweight WSL2 setup guide and fast local setup script](https://github.com/karmada-io/karmada/pull/7575) · `karmada-io/karmada`
+- 🟡 [Update FPS description in README](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/2) · `harshdwivediiiii/Driver-Drowsiness-Detection`
+- 🟣 [Improve README and add contributors](https://github.com/harshdwivediiiii/Driver-Drowsiness-Detection/pull/1) · `harshdwivediiiii/Driver-Drowsiness-Detection`
+- 🟣 [ADDED NEW FEATURE](https://github.com/harshdwivediiiii/pathfinder-ai/pull/8) · `harshdwivediiiii/pathfinder-ai`
+<!--PRS:END-->
+
+## 🎤 Community
+
+**AWS Student Builder Group Leader at RCET** (Nov 2025 to Nov 2026)
+
+- Built a community of **100+ members**, with **50+ AWS-certified** students
+- Took the group through **Bronze → Silver → Gold**
+- Hosted **AWS Student Community Day Bhilai 2026**, the first at RCET
+- Ran sessions on SageMaker, Cloud & DevOps and Kiro
+
+## 🛠️ Toolbox
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,go,react,nodejs,express,mongodb,fastapi,flask,aws,docker,kubernetes,githubactions,git,sklearn,tailwind&perline=9" alt="Python, Java, JavaScript, TypeScript, Go, React, Node.js, Express, MongoDB, FastAPI, Flask, AWS, Docker, Kubernetes, GitHub Actions, Git, scikit-learn, Tailwind"/>
+</div>
+
+**Learning now:** DSA · MERN · NLP
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhishekk-y16/abhishekk-y16/output/snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/abhishekk-y16/abhishekk-y16/output/snake-light.svg" width="100%"/>
+</picture>
+
+<div align="center">
+
+**Open to internships, fellowships and open-source collaboration.**
+
+</div>
