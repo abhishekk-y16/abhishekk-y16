@@ -6,7 +6,7 @@
 
 </div>
 
-**Third-year CSE (AI/ML) student at RCET Bhilai.** I like taking an idea from a model or an API all the way to something deployed. Coming from a tier-3 college taught me to build the room I wanted to be in.
+**Computer Science student.** I like taking an idea from a model or an API all the way to something deployed.
 
 ## 🚀 Featured builds
 
@@ -17,15 +17,13 @@
 ### 🕵️ [VeriGraph AI](https://github.com/abhishekk-y16/VeriGraph-AI)
 Propaganda detection and claim verification with DistilBERT.
 
-🥈 **Runner-up, Hack-Sprint (March 2026), team lead**
+🥈 **Runner-up, Hack-Sprint (March 2026)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌾 [KisanBuddy](https://github.com/abhishekk-y16/KisanBuddy)
 Crop disease diagnosis, market prices and weather alerts for farmers, in Indian languages.
-
-[Live demo →](https://kisan-buddy.vercel.app)
 
 </td>
 </tr>
@@ -40,8 +38,6 @@ Turns spoken family recipes in Indian languages into structured steps, using Ama
 
 ### 📈 [EleUse](https://github.com/abhishekk-y16/EleUse)
 Demand forecasting with Random Forest.
-
-[Live demo →](https://eleuse.vercel.app)
 
 </td>
 </tr>
