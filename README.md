@@ -78,7 +78,7 @@ flowchart LR
 - 🟡 [Clarify Andaaz-Se’s purpose in the README](https://github.com/abhishekk-y16/Andaaz-Se/pull/1) · `abhishekk-y16/Andaaz-Se`
 - 🟡 [docs: add lightweight WSL2 setup guide and fast local setup script](https://github.com/karmada-io/karmada/pull/7575) · `karmada-io/karmada`
 
-## 🎤 Community
+## 🎤 Community Exp
 
 **AWS SBGL** (Nov 2025 to Nov 2026)
 
